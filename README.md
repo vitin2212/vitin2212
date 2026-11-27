@@ -41,3 +41,7 @@ I enjoy learning new technologies, solving problems and building practical proje
 ## 📊 GitHub Statistics
 
 ![Victor's GitHub Stats](https://github-stats-extended.vercel.app/api?username=vitin2212&show_icons=true&theme=tokyonight)
+
+## 💻 Most Used Languages
+
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=vitin2212&layout=compact&theme=tokyonight)

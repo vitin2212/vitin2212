@@ -26,11 +26,25 @@ I enjoy learning new technologies, solving problems and building practical proje
 
 ---
 
-### 🌐 Connect with Me
+---
 
-- **Portfolio:** https://vitin2212.github.io/
-- **GitHub:** https://github.com/vitin2212
-- **LinkedIn:** www.linkedin.com/in/victor-luis-soares-brito
+## 🌐 Let's Connect!
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/victor-luis-soares-brito/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://vitin2212.github.io/">
+    <img src="https://img.shields.io/badge/Portfolio-Visit-1E90FF?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  </a>
+  <a href="https://github.com/vitin2212">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
+
+<p align="center">
+  <i>Always learning. Always building. Always evolving. 🚀</i>
+</p>
 
 ---
 

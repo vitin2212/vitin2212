@@ -1,16 +1,37 @@
-## Hi there 👋
+# Hi, I'm Victor! 👋
 
-<!--
-**vitin2212/vitin2212** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 💻 Information Systems Student | Aspiring IT Professional
 
-Here are some ideas to get you started:
+I'm passionate about technology and interested in Software Development, Cybersecurity, Artificial Intelligence and IT Infrastructure.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy learning new technologies, solving problems and building practical projects.
+
+---
+
+### 🛠️ Technologies & Tools
+
+- **Programming:** Python, JavaScript
+- **Web Development:** HTML, CSS
+- **Database:** SQL
+- **Tools:** Git, GitHub, Microsoft Office
+
+---
+
+### 🎯 Current Goals
+
+- Improve my software development skills
+- Build practical and creative projects
+- Expand my knowledge of cybersecurity
+- Explore Artificial Intelligence and IT infrastructure
+
+---
+
+### 🌐 Connect with Me
+
+- **Portfolio:** https://vitin2212.github.io/
+- **GitHub:** https://github.com/vitin2212
+- **LinkedIn:** www.linkedin.com/in/victor-luis-soares-brito
+
+---
+
+*Always learning. Always building. Always evolving.* 🚀

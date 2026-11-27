@@ -35,3 +35,9 @@ I enjoy learning new technologies, solving problems and building practical proje
 ---
 
 *Always learning. Always building. Always evolving.* 🚀
+
+---
+
+## 📊 GitHub Statistics
+
+![Victor's GitHub Stats](https://github-stats-extended.vercel.app/api?username=vitin2212&show_icons=true&theme=tokyonight)

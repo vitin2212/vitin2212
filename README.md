@@ -59,3 +59,7 @@ I enjoy learning new technologies, solving problems and building practical proje
 ## 💻 Most Used Languages
 
 ![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=vitin2212&layout=compact&theme=tokyonight)
+
+<p align="center">
+  <img src="banner.jpg" width="100%" alt="Victor Luis - Information Systems Student">
+</p>
